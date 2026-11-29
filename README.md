@@ -50,6 +50,3 @@ portfolio/
 │   └── maria-clara.jpg
 └── README.md
 ```
-
----
-Feito com 💙 por Maria Clara Freitas
