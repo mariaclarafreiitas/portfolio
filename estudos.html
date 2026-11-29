@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Links de estudo recomendados por Maria Clara Freitas.">
+  <title>Estudos | Maria Clara Freitas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="fundo" aria-hidden="true">
+    <div class="mancha mancha-1"></div>
+    <div class="mancha mancha-2"></div>
+    <div class="mancha mancha-3"></div>
+    <svg class="linhas" viewBox="0 0 1200 800" preserveAspectRatio="none">
+      <path d="M0 260 C 220 230, 320 60, 470 0"/>
+      <path d="M0 520 C 200 500, 320 600, 300 800"/>
+      <path d="M1200 90 C 1060 110, 1050 300, 1200 330"/>
+      <path d="M760 800 C 860 650, 1060 640, 1200 700"/>
+    </svg>
+  </div>
+
+  <header>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="index.html" class="logo"><svg class="brilho " width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg> maria clara<span>.</span></a>
+      <button class="botao-menu" type="button" aria-label="Abrir menu">☰</button>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre mim</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="estudos.html" class="ativo">Estudos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h1 class="titulo-secao">links de estudo</h1>
+      <p>Materiais que uso para estudar. Clique numa categoria para filtrar!</p>
+      <div class="filtros">
+        <button class="filtro ativo" type="button" data-filtro="todos">Todos</button>
+        <button class="filtro" type="button" data-filtro="html">HTML &amp; CSS</button>
+        <button class="filtro" type="button" data-filtro="js">JavaScript</button>
+        <button class="filtro" type="button" data-filtro="logica">Lógica</button>
+        <button class="filtro" type="button" data-filtro="ferramentas">Ferramentas</button>
+      </div>
+      <div class="grade">
+        <article class="card card-estudo" data-categoria="html">
+          <span class="categoria">HTML &amp; CSS</span>
+          <h3>MDN Web Docs</h3>
+          <p>Documentação completa de HTML, CSS e JavaScript.</p>
+          <a href="https://developer.mozilla.org/pt-BR/" class="link-card" target="_blank" rel="noopener">Acessar →</a>
+        </article>
+        <article class="card card-estudo" data-categoria="html">
+          <span class="categoria">HTML &amp; CSS</span>
+          <h3>Flexbox Froggy</h3>
+          <p>Jogo para aprender Flexbox ajudando sapinhos.</p>
+          <a href="https://flexboxfroggy.com/#pt-br" class="link-card" target="_blank" rel="noopener">Acessar →</a>
+        </article>
+        <article class="card card-estudo" data-categoria="html">
+          <span class="categoria">HTML &amp; CSS</span>
+          <h3>Grid Garden</h3>
+          <p>Jogo para aprender CSS Grid regando uma horta.</p>
+          <a href="https://cssgridgarden.com/#pt-br" class="link-card" target="_blank" rel="noopener">Acessar →</a>
+        </article>
+        <article class="card card-estudo" data-categoria="js">
+          <span class="categoria">JavaScript</span>
+          <h3>JavaScript.info</h3>
+          <p>Tutorial de JavaScript do básico ao avançado.</p>
+          <a href="https://javascript.info/" class="link-card" target="_blank" rel="noopener">Acessar →</a>
+        </article>
+        <article class="card card-estudo" data-categoria="js">
+          <span class="categoria">JavaScript</span>
+          <h3>Cisco Networking Academy</h3>
+          <p>Onde fiz meu curso de JavaScript.</p>
+          <a href="https://www.netacad.com/" class="link-card" target="_blank" rel="noopener">Acessar →</a>
+        </article>
+        <article class="card card-estudo" data-categoria="logica">
+          <span class="categoria">Lógica</span>
+          <h3>Beecrowd</h3>
+          <p>Exercícios de programação para treinar lógica.</p>
+          <a href="https://judge.beecrowd.com/" class="link-card" target="_blank" rel="noopener">Acessar →</a>
+        </article>
+        <article class="card card-estudo" data-categoria="logica">
+          <span class="categoria">Lógica</span>
+          <h3>Curso em Vídeo</h3>
+          <p>Aulas gratuitas de algoritmos e programação.</p>
+          <a href="https://www.cursoemvideo.com/" class="link-card" target="_blank" rel="noopener">Acessar →</a>
+        </article>
+        <article class="card card-estudo" data-categoria="ferramentas">
+          <span class="categoria">Ferramentas</span>
+          <h3>Git e GitHub (Docs)</h3>
+          <p>Guia oficial para usar o GitHub.</p>
+          <a href="https://docs.github.com/pt" class="link-card" target="_blank" rel="noopener">Acessar →</a>
+        </article>
+        <article class="card card-estudo" data-categoria="ferramentas">
+          <span class="categoria">Ferramentas</span>
+          <h3>W3C Validator</h3>
+          <p>Validador de HTML usado neste site.</p>
+          <a href="https://validator.w3.org/" class="link-card" target="_blank" rel="noopener">Acessar →</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>✦ Feito com 💙 por Maria Clara Freitas · <span id="ano">2026</span></p>
+    <p><a href="https://www.linkedin.com/in/maria-clara-freitas-10340542b" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/mariaclarafreiitas" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

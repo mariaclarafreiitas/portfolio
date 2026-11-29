@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projetos de Maria Clara Freitas, incluindo o semáforo acessível do Projeto 1.">
+  <title>Projetos | Maria Clara Freitas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="fundo" aria-hidden="true">
+    <div class="mancha mancha-1"></div>
+    <div class="mancha mancha-2"></div>
+    <div class="mancha mancha-3"></div>
+    <svg class="linhas" viewBox="0 0 1200 800" preserveAspectRatio="none">
+      <path d="M0 260 C 220 230, 320 60, 470 0"/>
+      <path d="M0 520 C 200 500, 320 600, 300 800"/>
+      <path d="M1200 90 C 1060 110, 1050 300, 1200 330"/>
+      <path d="M760 800 C 860 650, 1060 640, 1200 700"/>
+    </svg>
+  </div>
+
+  <header>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="index.html" class="logo"><svg class="brilho " width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg> maria clara<span>.</span></a>
+      <button class="botao-menu" type="button" aria-label="Abrir menu">☰</button>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre mim</a></li>
+        <li><a href="projetos.html" class="ativo">Projetos</a></li>
+        <li><a href="estudos.html">Estudos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h1 class="titulo-secao">projetos</h1>
+
+      <article class="card projeto">
+        <aside class="projeto-info">
+          <dl>
+            <dt>Disciplina</dt>
+            <dd>Projetos 1</dd>
+            <dt>Período</dt>
+            <dd>2026.2</dd>
+            <dt>Tecnologias</dt>
+            <dd>Arduino (C++), sensor de som, módulo MP3 YX5300 e LEDs</dd>
+            <dt>Links</dt>
+            <dd><a href="https://sites.google.com/cesar.school/site-grupo-13/home" target="_blank" rel="noopener">Site do projeto</a></dd>
+            <dd><a href="https://github.com/yuk1407/Arduino-Projetos-1" target="_blank" rel="noopener">Código no GitHub</a></dd>
+          </dl>
+        </aside>
+
+        <div>
+          <h2>🚦 Semáforo acessível para pessoas com deficiência visual</h2>
+          <p>
+            No Projeto 1, meu grupo criou o protótipo de um semáforo de pedestres que avisa
+            por som quando é seguro atravessar. Quem tem deficiência visual não consegue ver
+            a luz do semáforo, então o aviso sonoro dá mais autonomia e segurança na travessia.
+          </p>
+
+          <h3>Como funciona</h3>
+          <ul>
+            <li>Os LEDs seguem o ciclo do semáforo: verde, amarelo e vermelho;</li>
+            <li>Quando o sinal fica verde, um módulo MP3 toca um aviso sonoro em loop;</li>
+            <li>Um sensor de som mede o barulho da rua e ajusta o volume sozinho: mais alto em lugares barulhentos e mais baixo em lugares silenciosos;</li>
+            <li>O volume muda de forma suave e não abaixa durante o mesmo sinal verde, para o aviso não sumir no meio da travessia.</li>
+          </ul>
+
+          <details>
+            <summary>O que eu aprendi</summary>
+            <p>
+              Aprendi a pensar em acessibilidade desde o começo de um projeto, a montar
+              circuitos com Arduino e a trabalhar em equipe para transformar uma ideia em um
+              protótipo que funciona de verdade.
+            </p>
+          </details>
+        </div>
+      </article>
+    </section>
+
+    <section>
+      <h2 class="titulo-secao">este portfólio</h2>
+      <article class="card">
+        <h3>Site de portfólio 💙</h3>
+        <p>
+          Site feito com HTML, CSS e JavaScript, usando Flexbox e Grid no layout,
+          tags semânticas e alguns recursos interativos em JavaScript.
+        </p>
+        <a href="https://github.com/mariaclarafreiitas" class="link-card" target="_blank" rel="noopener">Ver meu GitHub →</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>✦ Feito com 💙 por Maria Clara Freitas · <span id="ano">2026</span></p>
+    <p><a href="https://www.linkedin.com/in/maria-clara-freitas-10340542b" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/mariaclarafreiitas" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
